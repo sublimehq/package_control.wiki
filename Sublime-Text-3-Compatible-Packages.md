@@ -11,7 +11,6 @@
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
-* [NodeSelect](https://github.com/sublimator/NodeSelect)
 * [Origami](https://github.com/SublimeText/Origami)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
@@ -49,6 +48,8 @@
     * Checkout the ST3 branch
 * [hg4subl](https://bitbucket.org/thejeshgn/hg4subl)
     * Patch with [this pull request](https://bitbucket.org/thejeshgn/hg4subl/pull-request/8/sublime-text-3-compatibility-tweaks/diff)
+* [NodeSelect](https://github.com/sublimator/NodeSelect)
+    * Needs additional packages installed
 * [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
     * Checkout ST3 branch
 * [RegReplace](https://github.com/facelessuser/RegReplace/)
