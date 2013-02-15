@@ -10,6 +10,7 @@
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
+* [IMESupport](https://github.com/chikatoike/IMESupport)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
 * [Origami](https://github.com/SublimeText/Origami)
