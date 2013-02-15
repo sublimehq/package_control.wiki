@@ -1,0 +1,119 @@
+# ST3 Compatibility List #
+
+## Working ##
+* [ADBView](https://github.com/quarnster/ADBView)
+* [Case Conversionn](https://github.com/jdc0589/CaseConversion)
+* [ColorPicker](http://weslly.github.com/ColorPicker/)
+* [CompleteSharp](https://github.com/quarnster/CompleteSharp)
+* [CursorRuler](https://github.com/icylace/CursorRuler)
+* [EditPreferences](https://github.com/sublimator/EditPreferences)
+* [File History](https://github.com/FichteFoll/sublimetext-filehistory)
+* [google-search](https://bitbucket.org/nwjlyons/google-search)
+* [HighlightWords](https://github.com/seanliang/HighlightWords)
+* [Loremipsum](https://github.com/billymoon/LoremIpsum)
+* [NodeSelect](https://github.com/sublimator/NodeSelect)
+* [Origami](https://github.com/SublimeText/Origami)
+* [PlainTasks](https://github.com/aziz/PlainTasks)
+* [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
+* [SublimeClang](https://github.com/quarnster/SublimeClang)
+* [SublimeGDB](https://github.com/quarnster/SublimeGDB)
+* [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
+* [SublimeJava](https://github.com/quarnster/SublimeJava)
+* [SublimeSBT](https://github.com/jarhart/SublimeSBT)
+* [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
+* [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
+* [Tradsim](https://github.com/erinata/SublimeTradsim)
+* [Trailing spaces](https://github.com/SublimeText/TrailingSpaces)
+* [Vintageous](https://github.com/guillermooo/Vintageous)
+
+## Needs Extra Steps ##
+* [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
+    * Checkout ST3 branch
+* [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
+    * Checkout BH2ST3 branch
+* [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter)
+    * Checkout the BHST3 branch
+* [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
+    * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
+* [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
+    * Patch with pull request 22
+* [Emmet](https://github.com/sergeche/emmet-sublime)
+    * Checkout st3 branch
+* [FavoriteFiles](https://github.com/facelessuser/FavoriteFiles)
+    * Checkout ST3 branch
+* [FuzzyFileNav](https://github.com/facelessuser/FuzzyFileNav)
+    * Checkout ST3 branch
+* [Git](https://github.com/kemayo/sublime-text-2-git)
+    * Checkout branch python3
+* [HexViewer](https://github.com/facelessuser/HexViewer)
+    * Checkout the ST3 branch
+* [hg4subl](https://bitbucket.org/thejeshgn/hg4subl)
+    * Patch with [this pull request](https://bitbucket.org/thejeshgn/hg4subl/pull-request/8/sublime-text-3-compatibility-tweaks/diff)
+* [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
+    * Checkout ST3 branch
+* [RegReplace](https://github.com/facelessuser/RegReplace/)
+    * Checkout ST3 branch
+* [ScopeHunter](https://github.com/facelessuser/ScopeHunter)
+    * Checkout ST3 branch
+* [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
+    * Checkout the sublime-text-3 branch
+
+## Works With Errors ##
+* [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8)
+    * Not fully function.
+    * Sublime Text 3 is still in its very early beta period, and it
+      lacks an API which ConvertToUTF8 depends on. ConvertToUTF8
+      might not work fully until this problem is resolved.
+* [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
+    * Partial support
+    * See [here](https://github.com/spadgos/sublime-jsdocs/pulls) for details
+* [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
+    * Main repo does not work yet
+    * See [here](https://github.com/titoBouzout/SideBarEnhancements/pull/74) for more info
+* [Theme: Nexus](https://github.com/EleazarCrusader/nexus-theme)
+
+## Not working ##
+* [Alignment](https://github.com/wbond/sublime_alignment)
+* [AutoFileName](https://github.com/BoundInCode/AutoFileName)
+* [Change Quotes](https://github.com/colinta/SublimeChangeQuotes)
+* [Gist](https://github.com/condemil/Gist)
+* [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
+* [Github](https://github.com/bgreenlee/sublime-github)
+* [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
+* [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
+* [KeymapManager](https://github.com/welefen/KeymapManager)
+* [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
+* [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
+* [Tag](https://github.com/SublimeText/Tag)
+* [Themr](https://github.com/skt84/Themr)
+* [Tortoise](https://github.com/wbond/sublime_tortoise)
+
+## Groupings ##
+### Working ###
+* Ready for the non-technical user
+
+### Needs Extra Steps ###
+* Need some experience working with git, or being comfortable with manual
+  package installation.
+* The package works, but requires you to check out another branch of the
+  repo, or use a existing pull request.
+
+### Has Issues ###
+* Only ready for people who want to help fix the package's errors. No fully
+  functional version exists yet.
+
+### Not Working ###
+* Not ready for any kind of use. If you are a developer, and have time,
+  start working on getting them migrated!
+
+## Contributing ##
+If you add a new package, please include the following information and try
+to match the current style. Try to list know problems with packages, since
+this will help developers correct the errors. Also, reclassify packages as
+they are updated.
+
+Include:
+
+1. The name of the package.
+2. The URL of the package, either GitHub or BitBucket
+3. What branch need to be checked out, or a URL for additional information, if needed.
