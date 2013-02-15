@@ -85,8 +85,11 @@
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
+* SFTP
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
+* SVN
 * [Tag](https://github.com/SublimeText/Tag)
+* Terminal
 * [Themr](https://github.com/skt84/Themr)
 * [Tortoise](https://github.com/wbond/sublime_tortoise)
 
