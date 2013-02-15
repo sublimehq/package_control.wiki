@@ -13,6 +13,7 @@
 * [IMESupport](https://github.com/chikatoike/IMESupport)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
+* [Open-Include](https://github.com/SublimeText/Open-Include)
 * [Origami](https://github.com/SublimeText/Origami)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
