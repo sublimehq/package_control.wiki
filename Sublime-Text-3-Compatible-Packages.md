@@ -33,8 +33,6 @@
     * Checkout ST3 branch
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
-* [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter)
-    * Checkout the BHST3 branch
 * [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
 * [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
@@ -61,6 +59,8 @@
     * Checkout ST3 branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
+* [ExportHtml](https://github.com/facelessuser/ExportHtml)
+    * Checkout ST3 branch
 
 ## Works With Errors ##
 * [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8)
