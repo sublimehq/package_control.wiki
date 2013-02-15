@@ -11,6 +11,7 @@
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
+* [NaturalSelection](https://github.com/sublimator/NaturalSelection)
 * [Origami](https://github.com/SublimeText/Origami)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
