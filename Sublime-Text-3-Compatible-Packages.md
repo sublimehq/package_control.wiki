@@ -89,7 +89,7 @@
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * SVN
 * [Tag](https://github.com/SublimeText/Tag)
-* Terminal
+* [Terminal](https://github.com/wbond/sublime_terminal)
 * [Themr](https://github.com/skt84/Themr)
 * [Tortoise](https://github.com/wbond/sublime_tortoise)
 
