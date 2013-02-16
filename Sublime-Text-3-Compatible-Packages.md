@@ -87,6 +87,7 @@
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
+* [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
 * SFTP
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * SVN
