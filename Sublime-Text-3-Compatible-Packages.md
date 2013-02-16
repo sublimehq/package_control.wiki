@@ -85,6 +85,7 @@
 * [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
 * [Github](https://github.com/bgreenlee/sublime-github)
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
+* [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
