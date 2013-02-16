@@ -12,6 +12,7 @@
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [IMESupport](https://github.com/chikatoike/IMESupport)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
+* [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
 * [Open-Include](https://github.com/SublimeText/Open-Include)
 * [Origami](https://github.com/SublimeText/Origami)
