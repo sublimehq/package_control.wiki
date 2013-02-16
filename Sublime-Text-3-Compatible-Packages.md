@@ -39,6 +39,8 @@
     * Patch with pull request 22
 * [Emmet](https://github.com/sergeche/emmet-sublime)
     * Checkout st3 branch
+* [ExportHtml](https://github.com/facelessuser/ExportHtml)
+    * Checkout ST3 branch
 * [FavoriteFiles](https://github.com/facelessuser/FavoriteFiles)
     * Checkout ST3 branch
 * [FuzzyFileNav](https://github.com/facelessuser/FuzzyFileNav)
@@ -59,8 +61,6 @@
     * Checkout ST3 branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
-* [ExportHtml](https://github.com/facelessuser/ExportHtml)
-    * Checkout ST3 branch
 
 ## Works With Errors ##
 * [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8)
