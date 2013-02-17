@@ -6,6 +6,7 @@
 * [ColorPicker](http://weslly.github.com/ColorPicker/)
 * [CompleteSharp](https://github.com/quarnster/CompleteSharp)
 * [CursorRuler](https://github.com/icylace/CursorRuler)
+* [Djaneiro](https://github.com/squ1b3r/Djaneiro)
 * [EditPreferences](https://github.com/sublimator/EditPreferences)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
