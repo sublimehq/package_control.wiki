@@ -5,6 +5,7 @@
 * [Case Conversionn](https://github.com/jdc0589/CaseConversion)
 * [ColorPicker](http://weslly.github.com/ColorPicker/)
 * [CompleteSharp](https://github.com/quarnster/CompleteSharp)
+* [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8)
 * [CriticMarkup](https://github.com/CriticMarkup/CriticMarkup-toolkit)
 * [CursorRuler](https://github.com/icylace/CursorRuler)
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
@@ -13,6 +14,7 @@
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [IMESupport](https://github.com/chikatoike/IMESupport)
+* [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools3)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
@@ -69,11 +71,6 @@
     * Checkout the sublime-text-3 branch
 
 ## Works With Errors ##
-* [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8)
-    * Not fully function.
-    * Sublime Text 3 is still in its very early beta period, and it
-      lacks an API which ConvertToUTF8 depends on. ConvertToUTF8
-      might not work fully until this problem is resolved.
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
     * Partial support
     * See [here](https://github.com/spadgos/sublime-jsdocs/pulls) for details
@@ -91,7 +88,6 @@
 * [Github](https://github.com/bgreenlee/sublime-github)
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
-* [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
 * [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
