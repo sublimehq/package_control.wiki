@@ -27,7 +27,6 @@
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
-* [SublimeJava](https://github.com/quarnster/SublimeJava)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
 * [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
@@ -98,6 +97,7 @@
 * [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
 * SFTP
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
+* [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
 * SVN
 * [Tag](https://github.com/SublimeText/Tag)
 * [Terminal](https://github.com/wbond/sublime_terminal)
