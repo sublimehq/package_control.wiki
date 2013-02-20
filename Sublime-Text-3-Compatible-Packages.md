@@ -11,6 +11,7 @@
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
 * [EditPreferences](https://github.com/sublimator/EditPreferences)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
+* [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [IMESupport](https://github.com/chikatoike/IMESupport)
