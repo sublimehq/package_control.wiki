@@ -5,7 +5,7 @@
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
 * [ColorPicker](http://weslly.github.com/ColorPicker/)
 * [CompleteSharp](https://github.com/quarnster/CompleteSharp)
-* [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8)(For Linux and OS X users:For Linux users: ConvertToUTF8 relies on several dynamic libraries which are missing in embedded version of Python of Sublime Text 2 and 3. This plugin can not work fully until you install them manully.)
+* [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8) (For Linux and OS X users: For Linux users: ConvertToUTF8 relies on several dynamic libraries which are missing in embedded version of Python of Sublime Text 2 and 3. This plugin can not work fully until you install them manually.)
 * [CriticMarkup](https://github.com/CriticMarkup/CriticMarkup-toolkit)
 * [CursorRuler](https://github.com/icylace/CursorRuler)
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
