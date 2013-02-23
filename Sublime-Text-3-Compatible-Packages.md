@@ -62,6 +62,8 @@
     * Patch with [this pull request](https://bitbucket.org/thejeshgn/hg4subl/pull-request/8/sublime-text-3-compatibility-tweaks/diff)
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
     * Needs additional packages installed
+* [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
+   * Must be added as a repository to package control manually. See README install instructions for details.
 * [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
     * Checkout ST3 branch
 * [RegReplace](https://github.com/facelessuser/RegReplace/)
