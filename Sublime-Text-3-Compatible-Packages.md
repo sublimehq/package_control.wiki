@@ -35,6 +35,7 @@
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
 * [Trailing spaces](https://github.com/SublimeText/TrailingSpaces)
+* [URLEncode](https://github.com/mastahyeti/URLEncode)
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 
 ## Needs Extra Steps ##
@@ -72,8 +73,6 @@
     * Checkout ST3 branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
-* [URLEncode](https://github.com/mastahyeti/URLEncode)
-    * Path with [this pull request](https://github.com/mastahyeti/URLEncode/pull/4)
 
 ## Works With Errors ##
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
