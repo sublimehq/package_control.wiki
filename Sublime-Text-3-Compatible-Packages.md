@@ -2,6 +2,7 @@
 
 ## Working ##
 * [ADBView](https://github.com/quarnster/ADBView)
+* [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
 * [ColorPicker](http://weslly.github.com/ColorPicker/)
 * [CompleteSharp](https://github.com/quarnster/CompleteSharp)
@@ -39,8 +40,6 @@
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 
 ## Needs Extra Steps ##
-* [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
-    * Checkout ST3 branch
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
 * [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
