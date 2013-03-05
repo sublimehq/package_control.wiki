@@ -42,6 +42,8 @@
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 
 ## Needs Extra Steps ##
+* [AutoBackups](https://github.com/LONGMANi/sublimetext-autobackups)
+    * Checkout ST3 branch
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
 * [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
@@ -71,6 +73,8 @@
 * [RegReplace](https://github.com/facelessuser/RegReplace/)
     * Checkout ST3 branch
 * [ScopeHunter](https://github.com/facelessuser/ScopeHunter)
+    * Checkout ST3 branch
+* [StringUtilities](https://github.com/LONGMANi/sublimetext-stringutilities)
     * Checkout ST3 branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
