@@ -3,6 +3,7 @@
 ## Working ##
 * [ADBView](https://github.com/quarnster/ADBView)
 * [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
+    * Plan to add some enhancements to the ST3 branch, though master is compatible with both ST2 and ST3.
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
 * [ColorPicker](http://weslly.github.com/ColorPicker/)
 * [CompleteSharp](https://github.com/quarnster/CompleteSharp)
