@@ -12,6 +12,7 @@
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
 * [EditPreferences](https://github.com/sublimator/EditPreferences)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
+* [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
