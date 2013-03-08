@@ -64,6 +64,10 @@
     * Checkout the ST3 branch
 * [hg4subl](https://bitbucket.org/thejeshgn/hg4subl)
     * Patch with [this pull request](https://bitbucket.org/thejeshgn/hg4subl/pull-request/8/sublime-text-3-compatibility-tweaks/diff)
+* [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
+    * Clone this [fork](https://github.com/gnarula/Nettuts-Fetch) and checkout the ST3 branch
+    * I did submit a [pull request](https://github.com/weslly/Nettuts-Fetch/pull/22) to the original repo but haven't heard from the author yet.
+    * Needs to be tested
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
     * Needs additional packages installed
 * [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
@@ -99,7 +103,6 @@
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
-* [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
 * SFTP
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
