@@ -65,7 +65,7 @@
 * [hg4subl](https://bitbucket.org/thejeshgn/hg4subl)
     * Patch with [this pull request](https://bitbucket.org/thejeshgn/hg4subl/pull-request/8/sublime-text-3-compatibility-tweaks/diff)
 * [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
-    * Clone this [fork](https://github.com/gnarula/Nettuts-Fetch) and checkout the ST3 branch
+    * Clone this [fork](https://github.com/gnarula/Nettuts-Fetch) and checkout the st3 branch
     * I did submit a [pull request](https://github.com/weslly/Nettuts-Fetch/pull/22) to the original repo but haven't heard from the author yet.
     * Needs to be tested
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
