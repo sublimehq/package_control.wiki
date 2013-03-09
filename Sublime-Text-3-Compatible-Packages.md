@@ -80,6 +80,9 @@
     * Checkout ST3 branch
 * [StringUtilities](https://github.com/LONGMANi/sublimetext-stringutilities)
     * Checkout ST3 branch
+* [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
+    * Now for Windows x86 and Windows x86_64
+    * pyastyle binary need to be compiled for other platforms
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
 
