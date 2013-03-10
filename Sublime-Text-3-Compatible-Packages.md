@@ -30,6 +30,9 @@
 * [Pandown3](https://github.com/phyllisstein/Pandown3)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
+* [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
+    * Works for both Windows and Linux
+    * Missing OS X Port
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
@@ -80,9 +83,6 @@
     * Checkout ST3 branch
 * [StringUtilities](https://github.com/LONGMANi/sublimetext-stringutilities)
     * Checkout ST3 branch
-* [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
-    * Now for Windows x86 and Windows x86_64
-    * pyastyle binary need to be compiled for other platforms
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
 
