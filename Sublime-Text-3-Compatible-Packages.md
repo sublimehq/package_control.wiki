@@ -28,6 +28,7 @@
 * [Open-Include](https://github.com/SublimeText/Open-Include)
 * [Origami](https://github.com/SublimeText/Origami)
 * [Pandown3](https://github.com/phyllisstein/Pandown3)
+* [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
