@@ -16,6 +16,7 @@
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
+* [Hex-to-HSL-Color](https://github.com/atadams/Hex-to-HSL-Color)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [HipsterIpsum](https://github.com/phyllisstein/HipsterIpsum3)
 * [IMESupport](https://github.com/chikatoike/IMESupport)
