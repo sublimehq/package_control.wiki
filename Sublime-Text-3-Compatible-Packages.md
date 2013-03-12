@@ -13,6 +13,7 @@
 * [CursorRuler](https://github.com/icylace/CursorRuler)
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
 * [EditPreferences](https://github.com/sublimator/EditPreferences)
+* [Expand Selection to Function (JavaScript)](https://github.com/gillibrand/expand-selection-to-function-js)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
