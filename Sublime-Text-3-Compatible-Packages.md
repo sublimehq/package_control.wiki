@@ -17,6 +17,7 @@
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
+* [HipsterIpsum](https://github.com/phyllisstein/HipsterIpsum3)
 * [IMESupport](https://github.com/chikatoike/IMESupport)
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
