@@ -25,7 +25,7 @@
 * [IMESupport](https://github.com/chikatoike/IMESupport)
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
-* [LaTeXTools](https://github.com/phyllisstein/LaTeXTools3)
+* [LaTeXTools](https://github.com/phyllisstein/LaTeXTools)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
 * [Modific](https://github.com/gornostal/Modific)
