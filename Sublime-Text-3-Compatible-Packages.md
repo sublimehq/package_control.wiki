@@ -92,6 +92,8 @@
     * Checkout ST3 branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
+* [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
+    * Patch with [pull request #71](https://github.com/revolunet/sublimetext-markdown-preview/pull/71)
 
 ## Works With Errors ##
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
@@ -112,7 +114,6 @@
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
-* [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
 * SFTP
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
