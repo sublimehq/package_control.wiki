@@ -52,14 +52,15 @@
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 
 ## Needs Extra Steps ##
+* [ApplySyntax](https://github.com/facelessuser/ApplySyntax)
+    * Checkout ST3 branch
+    * Previously known as [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
 * [AutoBackups](https://github.com/LONGMANi/sublimetext-autobackups)
     * Checkout ST3 branch
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
 * [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
-* [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
-    * Patch with pull request 22
 * [Emmet](https://github.com/sergeche/emmet-sublime)
     * Checkout st3 branch
 * [ExportHtml](https://github.com/facelessuser/ExportHtml)
