@@ -85,6 +85,9 @@
     * Needs to be tested
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
     * Needs additional packages installed
+* [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
+    * Checkout `python3` branch
+    * Creole renderer not working
 * [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
    * Must be added as a repository to package control manually. See README install instructions for details.
 * [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
@@ -117,7 +120,6 @@
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
-* [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
 * SFTP
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
