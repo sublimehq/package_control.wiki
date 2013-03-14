@@ -50,6 +50,7 @@
 * [Trailing spaces](https://github.com/SublimeText/TrailingSpaces)
 * [URLEncode](https://github.com/mastahyeti/URLEncode)
 * [Vintageous](https://github.com/guillermooo/Vintageous)
+* [Wind](https://github.com/phyllisstein/Wind)
 
 ## Needs Extra Steps ##
 * [ApplySyntax](https://github.com/facelessuser/ApplySyntax)
