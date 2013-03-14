@@ -80,8 +80,7 @@
     * Patch with [pull request #71](https://github.com/revolunet/sublimetext-markdown-preview/pull/71)
     * this pull request not work on latest Markdown Preview 'master' branch, would like to recommend to use michfield's [fork](https://github.com/michfield/sublimetext-markdown-preview) instead.
 * [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
-    * Clone this [fork](https://github.com/gnarula/Nettuts-Fetch) and checkout the st3 branch
-    * I did submit a [pull request](https://github.com/weslly/Nettuts-Fetch/pull/22) to the original repo but haven't heard from the author yet.
+    * Checkout st3 branch
     * Needs to be tested
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
     * Needs additional packages installed
