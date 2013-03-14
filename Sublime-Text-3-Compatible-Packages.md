@@ -116,6 +116,7 @@
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
+* [OmniMarkupPreviewer)(https://github.com/timonwong/OmniMarkupPreviewer)
 * SFTP
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
