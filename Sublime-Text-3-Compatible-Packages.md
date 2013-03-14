@@ -17,7 +17,7 @@
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
-* [GoSublime] (https://github.com/DisposaBoy/GoSublime)
+* [GoSublime] (https://github.com/DisposaBoy/GoSublime) (not working on [Ubuntu](https://github.com/DisposaBoy/GoSublime/issues/213))
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [Hex-to-HSL-Color](https://github.com/atadams/Hex-to-HSL-Color)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
