@@ -75,6 +75,9 @@
     * Checkout the ST3 branch
 * [hg4subl](https://bitbucket.org/thejeshgn/hg4subl)
     * Patch with [this pull request](https://bitbucket.org/thejeshgn/hg4subl/pull-request/8/sublime-text-3-compatibility-tweaks/diff)
+* [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
+    * Patch with [pull request #71](https://github.com/revolunet/sublimetext-markdown-preview/pull/71)
+    * this pull request not work on latest Markdown Preview 'master' branch, would like to recommend to use michfield's [fork](https://github.com/michfield/sublimetext-markdown-preview) instead.
 * [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
     * Clone this [fork](https://github.com/gnarula/Nettuts-Fetch) and checkout the st3 branch
     * I did submit a [pull request](https://github.com/weslly/Nettuts-Fetch/pull/22) to the original repo but haven't heard from the author yet.
@@ -93,8 +96,6 @@
     * Checkout ST3 branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout the sublime-text-3 branch
-* [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
-    * Patch with [pull request #71](https://github.com/revolunet/sublimetext-markdown-preview/pull/71)
 
 ## Works With Errors ##
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
