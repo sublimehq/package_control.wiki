@@ -32,6 +32,7 @@
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
 * [Open-Include](https://github.com/SublimeText/Open-Include)
 * [Origami](https://github.com/SublimeText/Origami)
+* [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
 * [Pandown3](https://github.com/phyllisstein/Pandown3)
 * [Phpcs](https://github.com/benmatselby/sublime-phpcs)
 * [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
@@ -87,8 +88,6 @@
 * [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
     * Checkout `python3` branch
     * Creole renderer not working
-* [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
-   * Must be added as a repository to package control manually. See README install instructions for details.
 * [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
     * Checkout ST3 branch
 * [RegReplace](https://github.com/facelessuser/RegReplace/)
