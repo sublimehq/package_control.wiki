@@ -30,6 +30,7 @@
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
 * [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
+* [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
 * [Open-Include](https://github.com/SublimeText/Open-Include)
 * [Origami](https://github.com/SublimeText/Origami)
 * [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
@@ -39,7 +40,7 @@
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
-    * Works for both Windows and Linux
+    * Working on both Windows and Linux
     * Missing OS X Port
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
@@ -85,9 +86,6 @@
     * Needs to be tested
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
     * Needs additional packages installed
-* [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
-    * Checkout `python3` branch
-    * Creole renderer not working
 * [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
     * Checkout ST3 branch
 * [RegReplace](https://github.com/facelessuser/RegReplace/)
