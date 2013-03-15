@@ -36,6 +36,7 @@
 * [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
 * [Pandown3](https://github.com/phyllisstein/Pandown3)
 * [Phpcs](https://github.com/benmatselby/sublime-phpcs)
+* [PHP Companion](https://github.com/erichard/SublimePHPCompanion)
 * [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
