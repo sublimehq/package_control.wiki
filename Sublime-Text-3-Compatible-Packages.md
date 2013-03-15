@@ -118,6 +118,8 @@
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * SFTP
+* [SublimeCTags](https://github.com/SublimeText/CTags)
+* [SublimeCTagsPHP](https://github.com/erichard/SublimeCTagsPHP)
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
 * SVN
