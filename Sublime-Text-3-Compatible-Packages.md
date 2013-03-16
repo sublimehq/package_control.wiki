@@ -41,8 +41,6 @@
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
-    * Working on both Windows and Linux
-    * Missing OS X Port
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
