@@ -25,6 +25,7 @@
 * [HipsterIpsum](https://github.com/phyllisstein/HipsterIpsum3)
 * [IMESupport](https://github.com/chikatoike/IMESupport)
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
+* [JsFormat](https://github.com/jdc0589/JsFormat)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools/tree/st3)
 * [Loremipsum](https://github.com/billymoon/LoremIpsum)
