@@ -17,6 +17,7 @@
 * [Expand Selection to Function (JavaScript)](https://github.com/gillibrand/expand-selection-to-function-js)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
+* [GenerateUUID](https://github.com/SublimeText/GenerateUUID)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [GoSublime] (https://github.com/DisposaBoy/GoSublime) (not working on [Ubuntu](https://github.com/DisposaBoy/GoSublime/issues/213))
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
