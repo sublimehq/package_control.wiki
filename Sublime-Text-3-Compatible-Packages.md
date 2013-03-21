@@ -96,8 +96,6 @@
     * Checkout ST3 branch
 * [StringUtilities](https://github.com/LONGMANi/sublimetext-stringutilities)
     * Checkout ST3 branch
-* [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
-    * Checkout the sublime-text-3 branch
 
 ## Works With Errors ##
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
@@ -107,6 +105,8 @@
     * Main repo does not work yet
     * See [here](https://github.com/titoBouzout/SideBarEnhancements/pull/74) for more info
 * [Theme: Nexus](https://github.com/EleazarCrusader/nexus-theme)
+* [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
+    * SyntaxError: invalid syntax File "/Users/vii/Library/Application Support/Sublime Text 3/Packages/SublimeLinter/sublimelinter/loader.py", line 20 print u'imported {0}'.format(mod)
 
 ## Not working ##
 * [Alignment](https://github.com/wbond/sublime_alignment)
