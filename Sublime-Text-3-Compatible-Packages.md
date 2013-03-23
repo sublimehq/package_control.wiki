@@ -5,6 +5,7 @@
 * [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
     * Plan to add some enhancements to the ST3 branch, though master is compatible with both ST2 and ST3.
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
+* [CheckBounce](https://github.com/phyllisstein/CheckBounce)
 * [ColorPicker](http://weslly.github.com/ColorPicker/)
 * [CompleteSharp](https://github.com/quarnster/CompleteSharp)
 * [ConvertToUTF8](https://github.com/seanliang/ConvertToUTF8) (For Linux and OS X users: For Linux users: ConvertToUTF8 relies on several dynamic libraries which are missing in embedded version of Python of Sublime Text 2 and 3. This plugin can not work fully until you install them manually.)
