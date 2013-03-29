@@ -45,7 +45,6 @@
 * [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
-* [SideBarEnhancements](https://github.com/klaascuvelier/SideBarEnhancements)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
@@ -98,6 +97,8 @@
     * Checkout ST3 branch
 * [ScopeHunter](https://github.com/facelessuser/ScopeHunter)
     * Checkout ST3 branch
+* [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
+    * Checkout 'st3atyourownrisk' branch
 * [StringUtilities](https://github.com/LONGMANi/sublimetext-stringutilities)
     * Checkout ST3 branch
 
@@ -105,9 +106,6 @@
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
     * Partial support
     * See [here](https://github.com/spadgos/sublime-jsdocs/pulls) for details
-* [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
-    * Main repo does not work yet
-    * See [here](https://github.com/titoBouzout/SideBarEnhancements/pull/74) for more info
 * [Theme: Nexus](https://github.com/EleazarCrusader/nexus-theme)
 
 ## Not working ##
