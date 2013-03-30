@@ -101,6 +101,8 @@
     * Checkout 'st3atyourownrisk' branch
 * [StringUtilities](https://github.com/LONGMANi/sublimetext-stringutilities)
     * Checkout ST3 branch
+* [sublimelint](https://github.com/lunixbochs/sublimelint)
+    * Checkout ST3 branch
 
 ## Works With Errors ##
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
