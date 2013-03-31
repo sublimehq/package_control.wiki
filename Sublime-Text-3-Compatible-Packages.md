@@ -127,6 +127,7 @@
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * SyntaxError: invalid syntax File "/Users/vii/Library/Application Support/Sublime Text 3/Packages/SublimeLinter/sublimelinter/loader.py", line 20 print u'imported {0}'.format(mod)
+    * to fix, please see this: https://github.com/SublimeLinter/SublimeLinter/pull/390
 * SVN
 * [Tag](https://github.com/SublimeText/Tag)
 * [Terminal](https://github.com/wbond/sublime_terminal)
