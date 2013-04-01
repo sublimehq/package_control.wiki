@@ -63,7 +63,7 @@
 * [ApplySyntax](https://github.com/facelessuser/ApplySyntax)
     * Checkout ST3 branch
     * Previously known as [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
-* [AutoBackups](https://github.com/LONGMANi/sublimetext-autobackups)
+* [AutoBackups](https://github.com/akalongman/sublimetext-autobackups)
     * Checkout ST3 branch
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
@@ -99,7 +99,7 @@
     * Checkout ST3 branch
 * [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
     * Checkout 'st3atyourownrisk' branch
-* [StringUtilities](https://github.com/LONGMANi/sublimetext-stringutilities)
+* [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
     * Checkout ST3 branch
