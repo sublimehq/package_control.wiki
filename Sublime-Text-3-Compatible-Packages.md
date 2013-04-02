@@ -72,6 +72,8 @@
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
 * [Emmet](https://github.com/sergeche/emmet-sublime)
     * Checkout st3 branch
+* [Ensime](https://github.com/sublimescala/sublime-ensime)
+    * Checkout ST3 branch
 * [ExportHtml](https://github.com/facelessuser/ExportHtml)
     * Checkout ST3 branch
 * [FavoriteFiles](https://github.com/facelessuser/FavoriteFiles)
