@@ -15,6 +15,7 @@
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
 * [EditPreferences](https://github.com/sublimator/EditPreferences)
 * [EditorConfig](https://github.com/sindresorhus/editorconfig-sublime)
+* [Emmet](https://github.com/sergeche/emmet-sublime)
 * [Expand Selection to Function (JavaScript)](https://github.com/gillibrand/expand-selection-to-function-js)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
@@ -70,8 +71,6 @@
     * Checkout BH2ST3 branch
 * [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
-* [Emmet](https://github.com/sergeche/emmet-sublime)
-    * Checkout st3 branch
 * [Ensime](https://github.com/sublimescala/sublime-ensime)
     * Checkout ST3 branch
 * [ExportHtml](https://github.com/facelessuser/ExportHtml)
@@ -106,6 +105,10 @@
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
     * Checkout ST3 branch
+* [Tag](https://github.com/SublimeText/Tag)
+    * Checkout ST3 branch
+
+
 
 ## Works With Errors ##
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
@@ -132,7 +135,6 @@
     * SyntaxError: invalid syntax File "/Users/vii/Library/Application Support/Sublime Text 3/Packages/SublimeLinter/sublimelinter/loader.py", line 20 print u'imported {0}'.format(mod)
     * to fix, please see this: https://github.com/SublimeLinter/SublimeLinter/pull/390
 * SVN
-* [Tag](https://github.com/SublimeText/Tag)
 * [Terminal](https://github.com/wbond/sublime_terminal)
 * [Themr](https://github.com/skt84/Themr)
 * [Tortoise](https://github.com/wbond/sublime_tortoise)
