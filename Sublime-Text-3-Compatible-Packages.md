@@ -31,7 +31,6 @@
 * [JsFormat](https://github.com/jdc0589/JsFormat)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools/tree/st3)
-* [Loremipsum](https://github.com/billymoon/LoremIpsum)
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
 * [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
