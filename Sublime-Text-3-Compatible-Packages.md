@@ -46,6 +46,7 @@
 * [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
+* [Random Text](https://github.com/dallbee/RandomText)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
