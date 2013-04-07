@@ -18,6 +18,7 @@
 * [Emmet](https://github.com/sergeche/emmet-sublime)
 * [Expand Selection to Function (JavaScript)](https://github.com/gillibrand/expand-selection-to-function-js)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
+* [Filter Lines](https://github.com/davidpeckham/FilterLines)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
 * [GenerateUUID](https://github.com/SublimeText/GenerateUUID)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
