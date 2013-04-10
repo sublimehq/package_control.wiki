@@ -56,7 +56,7 @@
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
 * [SublimeXDebug](https://github.com/klaascuvelier/SublimeXdebug)
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
-* [Trailing spaces](https://github.com/SublimeText/TrailingSpaces)
+* [Trailing Spaces](https://github.com/SublimeText/TrailingSpaces)
 * [URLEncode](https://github.com/mastahyeti/URLEncode)
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 * [Wind](https://github.com/phyllisstein/Wind)
