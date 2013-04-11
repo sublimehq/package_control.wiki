@@ -17,6 +17,7 @@
 * [EditorConfig](https://github.com/sindresorhus/editorconfig-sublime)
 * [Emmet](https://github.com/sergeche/emmet-sublime)
 * [Expand Selection to Function (JavaScript)](https://github.com/gillibrand/expand-selection-to-function-js)
+* [eZ Publish Syntax](https://github.com/SirReal/eZ-Publish-Syntax)
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [Filter Lines](https://github.com/davidpeckham/FilterLines)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
