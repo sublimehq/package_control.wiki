@@ -103,6 +103,8 @@
     * Checkout ST3 branch
 * [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
     * Checkout 'st3atyourownrisk' branch
+* [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
+    * Checkout sublime-text-3 branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
@@ -133,9 +135,6 @@
 * [SublimeCTagsPHP](https://github.com/erichard/SublimeCTagsPHP)
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
-* [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
-    * SyntaxError: invalid syntax File "/Users/vii/Library/Application Support/Sublime Text 3/Packages/SublimeLinter/sublimelinter/loader.py", line 20 print u'imported {0}'.format(mod)
-    * to fix, please see this: https://github.com/SublimeLinter/SublimeLinter/pull/390
 * SVN
 * [Terminal](https://github.com/wbond/sublime_terminal)
 * [Themr](https://github.com/skt84/Themr)
