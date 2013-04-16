@@ -36,6 +36,7 @@
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
 * [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
+* [ObjcToRubyMotion](https://github.com/thinkclay/Sublime-ObjcToRubyMotion)
 * [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
 * [Open-Include](https://github.com/SublimeText/Open-Include)
 * [Origami](https://github.com/SublimeText/Origami)
