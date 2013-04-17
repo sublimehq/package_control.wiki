@@ -104,7 +104,7 @@
 * [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
     * Checkout 'st3atyourownrisk' branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
-    * Checkout sublime-text-3 branch
+    * Checkout `st3` branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
