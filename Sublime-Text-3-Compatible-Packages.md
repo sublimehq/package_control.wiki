@@ -34,6 +34,7 @@
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools/tree/st3)
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
+* [memTask](https://github.com/max-mykhailenko/memTask)
 * [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
 * [ObjcToRubyMotion](https://github.com/thinkclay/Sublime-ObjcToRubyMotion)
