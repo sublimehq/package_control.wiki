@@ -88,6 +88,8 @@
     * Checkout the ST3 branch
 * [hg4subl](https://bitbucket.org/thejeshgn/hg4subl)
     * Patch with [this pull request](https://bitbucket.org/thejeshgn/hg4subl/pull-request/8/sublime-text-3-compatibility-tweaks/diff)
+* [LineEndings](https://github.com/SublimeText/LineEndings)
+    * Checkout branch st3
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
     * Patch with [pull request #71](https://github.com/revolunet/sublimetext-markdown-preview/pull/71)
     * this pull request not work on latest Markdown Preview 'master' branch, would like to recommend to use michfield's [fork](https://github.com/michfield/sublimetext-markdown-preview) instead.
