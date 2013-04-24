@@ -58,6 +58,7 @@
 * [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
 * [SublimeXDebug](https://github.com/klaascuvelier/SublimeXdebug)
+* [Table Editor](https://github.com/vkocubinsky/SublimeTableEditor)
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
 * [Trailing Spaces](https://github.com/SublimeText/TrailingSpaces)
 * [URLEncode](https://github.com/mastahyeti/URLEncode)
