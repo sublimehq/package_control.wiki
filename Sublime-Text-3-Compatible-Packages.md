@@ -97,6 +97,8 @@
 * [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
     * Checkout st3 branch
     * Needs to be tested
+* [Nodejs](https://github.com/tanepiper/SublimeText-Nodejs)
+    * Checkout sublime-text-3 branch
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
     * Needs additional packages installed
 * [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
