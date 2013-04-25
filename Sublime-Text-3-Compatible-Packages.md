@@ -32,6 +32,7 @@
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [JsFormat](https://github.com/jdc0589/JsFormat)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
+* [Laravel Blade](https://github.com/Medalink/laravel-blade)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools/tree/st3)
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
 * [memTask](https://github.com/max-mykhailenko/memTask)
