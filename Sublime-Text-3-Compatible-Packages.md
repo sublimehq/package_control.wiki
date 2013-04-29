@@ -49,6 +49,7 @@
 * [PHP-Unit](https://github.com/klaascuvelier/sublime-phpunit)
 * [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
+* [Python PEP8 Autoformat](https://bitbucket.org/StephaneBunel/pythonpep8autoformat)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [Random Text](https://github.com/dallbee/RandomText)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
