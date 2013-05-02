@@ -33,6 +33,7 @@
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [JavaScript Refactor] (https://github.com/s-a/sublime-text-refactor)
 * [JsFormat](https://github.com/jdc0589/JsFormat)
+* [JsRun](https://github.com/sindresorhus/sublime-jsrun)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
 * [Laravel Blade](https://github.com/Medalink/laravel-blade)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools/tree/st3)
