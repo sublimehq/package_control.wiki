@@ -55,6 +55,7 @@
 * [Python PEP8 Autoformat](https://bitbucket.org/StephaneBunel/pythonpep8autoformat)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [Random Text](https://github.com/dallbee/RandomText)
+* [Schemr](https://github.com/skt84/Schemr)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
