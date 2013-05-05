@@ -137,6 +137,7 @@
 * [Alignment](https://github.com/wbond/sublime_alignment)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Change Quotes](https://github.com/colinta/SublimeChangeQuotes)
+* [EasyMotion](https://github.com/tednaleid/sublime-EasyMotion)
 * [Gist](https://github.com/condemil/Gist)
 * [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
 * [Github](https://github.com/bgreenlee/sublime-github)
