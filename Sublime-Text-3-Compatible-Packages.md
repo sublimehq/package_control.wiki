@@ -64,6 +64,7 @@
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
 * [SublimeXDebug](https://github.com/klaascuvelier/SublimeXdebug)
 * [Table Editor](https://github.com/vkocubinsky/SublimeTableEditor)
+* [Themr](https://github.com/skt84/Themr)
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
 * [Trailing Spaces](https://github.com/SublimeText/TrailingSpaces)
 * [URLEncode](https://github.com/mastahyeti/URLEncode)
@@ -148,7 +149,6 @@
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
 * SVN
 * [Terminal](https://github.com/wbond/sublime_terminal)
-* [Themr](https://github.com/skt84/Themr)
 * [Tortoise](https://github.com/wbond/sublime_tortoise)
 
 ## Groupings ##
