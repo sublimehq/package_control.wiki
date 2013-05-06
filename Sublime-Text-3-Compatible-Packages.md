@@ -4,6 +4,7 @@
 * [ADBView](https://github.com/quarnster/ADBView)
 * [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
     * Plan to add some enhancements to the ST3 branch, though master is compatible with both ST2 and ST3.
+* [Andrew](https://github.com/Korcholis/Andrew)
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
 * [CodeFormatter](https://github.com/akalongman/sublimetext-codeformatter)
 * [CheckBounce](https://github.com/phyllisstein/CheckBounce)
