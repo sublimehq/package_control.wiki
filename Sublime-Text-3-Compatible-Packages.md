@@ -60,6 +60,7 @@
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
+* [SubliMerge](https://github.com/borysf/Sublimerge)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
 * [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
@@ -88,6 +89,8 @@
     * Checkout ST3 branch
 * [FavoriteFiles](https://github.com/facelessuser/FavoriteFiles)
     * Checkout ST3 branch
+* [FileDiffs](https://github.com/colinta/SublimeFileDiffs)
+    * Checkout st3 branch
 * [FuzzyFileNav](https://github.com/facelessuser/FuzzyFileNav)
     * Checkout ST3 branch
 * [Git](https://github.com/kemayo/sublime-text-2-git)
