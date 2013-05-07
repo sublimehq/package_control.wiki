@@ -154,6 +154,7 @@
 * [SublimeCTagsPHP](https://github.com/erichard/SublimeCTagsPHP)
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
+* [SublimeQuickFileCreator](https://github.com/noklesta/SublimeQuickFileCreator)
 * SVN
 * [Terminal](https://github.com/wbond/sublime_terminal)
 * [Tortoise](https://github.com/wbond/sublime_tortoise)
