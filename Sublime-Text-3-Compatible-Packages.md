@@ -82,6 +82,8 @@
     * Checkout ST3 branch
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
+* [Change Quotes](https://github.com/colinta/SublimeChangeQuotes)
+    * Checkout [st3 branch](https://github.com/colinta/SublimeChangeQuotes/tree/st3)
 * [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
 * [Ensime](https://github.com/sublimescala/sublime-ensime)
@@ -140,7 +142,6 @@
 ## Not working ##
 * [Alignment](https://github.com/wbond/sublime_alignment)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
-* [Change Quotes](https://github.com/colinta/SublimeChangeQuotes)
 * [EasyMotion](https://github.com/tednaleid/sublime-EasyMotion)
 * [Gist](https://github.com/condemil/Gist)
 * [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
