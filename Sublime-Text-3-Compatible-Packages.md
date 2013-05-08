@@ -121,7 +121,7 @@
 * [ScopeHunter](https://github.com/facelessuser/ScopeHunter)
     * Checkout ST3 branch
 * [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
-    * Checkout 'st3atyourownrisk' branch
+    * Checkout 'st3' branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout `sublime-text-3` branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
