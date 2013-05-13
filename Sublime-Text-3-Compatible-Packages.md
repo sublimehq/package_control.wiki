@@ -5,6 +5,7 @@
 * [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
     * Plan to add some enhancements to the ST3 branch, though master is compatible with both ST2 and ST3.
 * [Andrew](https://github.com/Korcholis/Andrew)
+* [AutoBackups](https://github.com/akalongman/sublimetext-autobackups)
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
 * [CodeFormatter](https://github.com/akalongman/sublimetext-codeformatter)
 * [CheckBounce](https://github.com/phyllisstein/CheckBounce)
@@ -79,8 +80,6 @@
 * [ApplySyntax](https://github.com/facelessuser/ApplySyntax)
     * Checkout ST3 branch
     * Previously known as [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
-* [AutoBackups](https://github.com/akalongman/sublimetext-autobackups)
-    * Checkout ST3 branch
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
 * [Change Quotes](https://github.com/colinta/SublimeChangeQuotes)
