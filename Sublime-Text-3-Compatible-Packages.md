@@ -41,6 +41,7 @@
 * [Laravel Blade](https://github.com/Medalink/laravel-blade)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools/tree/st3)
 * [less2css](https://github.com/timdouglas/sublime-less2css)
+* [local-history](https://github.com/vishr/local-history)
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
 * [memTask](https://github.com/max-mykhailenko/memTask)
 * [Modific](https://github.com/gornostal/Modific)
