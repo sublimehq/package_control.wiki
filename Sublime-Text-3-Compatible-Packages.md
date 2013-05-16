@@ -43,6 +43,7 @@
 * [less2css](https://github.com/timdouglas/sublime-less2css)
 * [local-history](https://github.com/vishr/local-history)
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
+* [Mediawiker](https://github.com/tosher/Mediawiker)
 * [memTask](https://github.com/max-mykhailenko/memTask)
 * [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
