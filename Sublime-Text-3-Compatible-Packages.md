@@ -47,6 +47,7 @@
 * [memTask](https://github.com/max-mykhailenko/memTask)
 * [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
+* [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
 * [ObjcToRubyMotion](https://github.com/thinkclay/Sublime-ObjcToRubyMotion)
 * [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
 * [Open-Include](https://github.com/SublimeText/Open-Include)
@@ -111,9 +112,6 @@
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
     * Patch with [pull request #71](https://github.com/revolunet/sublimetext-markdown-preview/pull/71)
     * this pull request not work on latest Markdown Preview 'master' branch, would like to recommend to use michfield's [fork](https://github.com/michfield/sublimetext-markdown-preview) instead.
-* [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
-    * Checkout st3 branch
-    * Needs to be tested
 * [Nodejs](https://github.com/tanepiper/SublimeText-Nodejs)
     * Checkout sublime-text-3 branch
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
