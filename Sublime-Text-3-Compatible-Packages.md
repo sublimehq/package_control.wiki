@@ -68,7 +68,7 @@
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
-* [Sublimerge](https://github.com/borysf/Sublimerge)
+* [SubliMerge](https://github.com/borysf/Sublimerge)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
 * [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
@@ -125,8 +125,6 @@
 * [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
     * Checkout 'st3' branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
-    * Checkout `sublime-text-3` branch
-* [Sublimerge](https://github.com/borysf/Sublimerge)
     * Checkout `sublime-text-3` branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
     * Checkout ST3 branch
