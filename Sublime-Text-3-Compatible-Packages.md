@@ -147,6 +147,7 @@
 * [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
 * [Github](https://github.com/bgreenlee/sublime-github)
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
+* [HtmlTidy](https://github.com/welovewordpress/SublimeHtmlTidy)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * SFTP
