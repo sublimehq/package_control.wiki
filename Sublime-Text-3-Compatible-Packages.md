@@ -157,6 +157,7 @@
 * [SublimeFormatSQL](https://github.com/freewizard/SublimeFormatSQL)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
 * [SublimeQuickFileCreator](https://github.com/noklesta/SublimeQuickFileCreator)
+* [SublimeTODO](https://github.com/robcowie/SublimeTODO)
 * SVN
 * [Sublime-Minifier](https://github.com/bistory/Sublime-Minifier)
 * [Terminal](https://github.com/wbond/sublime_terminal)
