@@ -16,6 +16,7 @@
 * [CSScomb](https://github.com/miripiruni/CSScomb-for-Sublime)
 * [CursorRuler](https://github.com/icylace/CursorRuler)
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
+* [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
 * [EditPreferences](https://github.com/sublimator/EditPreferences)
 * [EditorConfig](https://github.com/sindresorhus/editorconfig-sublime)
 * [Emmet](https://github.com/sergeche/emmet-sublime)
@@ -136,9 +137,6 @@
 
 
 ## Works With Errors ##
-* [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
-    * Partial support
-    * See [here](https://github.com/spadgos/sublime-jsdocs/pulls) for details
 * [Theme: Nexus](https://github.com/EleazarCrusader/nexus-theme)
 
 ## Not working ##
