@@ -61,6 +61,7 @@
 * [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
 * [Python PEP8 Autoformat](https://bitbucket.org/StephaneBunel/pythonpep8autoformat)
+* [Rails Latest Migration](https://github.com/alexpls/Rails-Latest-Migration)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [Random Text](https://github.com/dallbee/RandomText)
 * [Schemr](https://github.com/skt84/Schemr)
