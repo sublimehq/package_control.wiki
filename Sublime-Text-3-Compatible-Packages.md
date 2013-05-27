@@ -28,7 +28,6 @@
 * [Floobits](https://github.com/Floobits/sublime-text-2-plugin) (Doesn't work with Sublime Text 2 on Windows. Works with Sublime Text 3 on Windows, and 2/3 on Linux/OS X.)
 * [GenerateUUID](https://github.com/SublimeText/GenerateUUID)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
-* [Github](https://github.com/bgreenlee/sublime-github)
 * [GoSublime] (https://github.com/DisposaBoy/GoSublime) (not working on [Ubuntu](https://github.com/DisposaBoy/GoSublime/issues/213))
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
 * [Hex-to-HSL-Color](https://github.com/atadams/Hex-to-HSL-Color)
