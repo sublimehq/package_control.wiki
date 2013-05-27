@@ -75,6 +75,7 @@
 * [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
 * [SublimeXDebug](https://github.com/klaascuvelier/SublimeXdebug)
+* [sublime-github](https://github.com/bgreenlee/sublime-github)
 * [Table Editor](https://github.com/vkocubinsky/SublimeTableEditor)
 * [Themr](https://github.com/skt84/Themr)
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
