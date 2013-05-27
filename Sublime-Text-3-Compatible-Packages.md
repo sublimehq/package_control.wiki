@@ -145,10 +145,10 @@
 ## Not working ##
 * [Alignment](https://github.com/wbond/sublime_alignment)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
+* [Completion](https://github.com/quarnster/completion)
 * [EasyMotion](https://github.com/tednaleid/sublime-EasyMotion)
 * [Gist](https://github.com/condemil/Gist)
 * [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
-
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
 * [HtmlTidy](https://github.com/welovewordpress/SublimeHtmlTidy)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
