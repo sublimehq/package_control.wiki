@@ -16,6 +16,7 @@
 * [CriticMarkup](https://github.com/CriticMarkup/CriticMarkup-toolkit)
 * [CSScomb](https://github.com/miripiruni/CSScomb-for-Sublime)
 * [CursorRuler](https://github.com/icylace/CursorRuler)
+* [DeleteBlankLines](https://github.com/NicholasBuse/sublime_DeleteBlankLines)
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
 * [EditPreferences](https://github.com/sublimator/EditPreferences)
