@@ -66,6 +66,7 @@
 * [Rails Latest Migration](https://github.com/alexpls/Rails-Latest-Migration)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [Random Text](https://github.com/dallbee/RandomText)
+* [Ruby Hash Converter](https://github.com/iltempo/sublime-text-2-hash-syntax) (former Ruby 1.9 Hash Converter)
 * [Schemr](https://github.com/skt84/Schemr)
 * [Strapdown Markdown Preview](https://github.com/michfield/sublime-strapdown-preview)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
