@@ -10,6 +10,7 @@
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
 * [CodeFormatter](https://github.com/akalongman/sublimetext-codeformatter)
 * [CheckBounce](https://github.com/phyllisstein/CheckBounce)
+* [Better CoffeeScript](https://github.com/aponxi/sublime-better-coffeescript)
 * [ColorPicker](http://weslly.github.com/ColorPicker/)
 * [CompleteSharp](https://github.com/quarnster/CompleteSharp)
   * Project Discontinued
