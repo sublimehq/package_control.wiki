@@ -5,6 +5,7 @@
 * [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
     * Plan to add some enhancements to the ST3 branch, though master is compatible with both ST2 and ST3.
 * [Andrew](https://github.com/Korcholis/Andrew)
+* [AngularJS](https://github.com/angular-ui/AngularJS-sublime-package)
 * [AutoBackups](https://github.com/akalongman/sublimetext-autobackups)
 * [Case Conversion](https://github.com/jdc0589/CaseConversion)
 * [CodeFormatter](https://github.com/akalongman/sublimetext-codeformatter)
