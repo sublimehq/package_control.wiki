@@ -99,6 +99,8 @@
     * Checkout [st3 branch](https://github.com/colinta/SublimeChangeQuotes/tree/st3)
 * [ChangeTracker](https://github.com/alek-sys/ChangeTracker)
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
+* [Codeivate](http://www.codeivate.com)
+    * Checkout [sublime3 branch](https://github.com/codeivate/codeivate-st/tree/sublime3)
 * [Ensime](https://github.com/sublimescala/sublime-ensime)
     * Checkout ST3 branch
 * [ExportHtml](https://github.com/facelessuser/ExportHtml)
