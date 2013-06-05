@@ -56,6 +56,7 @@
 * [ObjcToRubyMotion](https://github.com/thinkclay/Sublime-ObjcToRubyMotion)
 * [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
 * [Open-Include](https://github.com/SublimeText/Open-Include)
+* [orgmode](https://github.com/danielmagnussons/orgmode)
 * [Origami](https://github.com/SublimeText/Origami)
 * [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
 * [Pandown](https://github.com/phyllisstein/Pandown)
