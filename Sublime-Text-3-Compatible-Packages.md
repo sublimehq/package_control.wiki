@@ -84,6 +84,7 @@
 * [sublime-github](https://github.com/bgreenlee/sublime-github)
 * [Table Editor](https://github.com/vkocubinsky/SublimeTableEditor)
 * [Themr](https://github.com/skt84/Themr)
+* [TOML](https://github.com/lmno/TOML)
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
 * [Trailing Spaces](https://github.com/SublimeText/TrailingSpaces)
 * [URLEncode](https://github.com/mastahyeti/URLEncode)
