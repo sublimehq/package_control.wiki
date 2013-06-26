@@ -29,7 +29,7 @@
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [Filter Lines](https://github.com/davidpeckham/FilterLines)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
-* [Floobits](https://github.com/Floobits/sublime-text-2-plugin) (Doesn't work with Sublime Text 2 on Windows. Works with Sublime Text 3 on Windows, and 2/3 on Linux/OS X.)
+* [Floobits](https://github.com/Floobits/floobits-sublime) (Doesn't work with Sublime Text 2 on Windows. Works with Sublime Text 3 on Windows, and 2/3 on Linux/OS X.)
 * [GenerateUUID](https://github.com/SublimeText/GenerateUUID)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [GoSublime] (https://github.com/DisposaBoy/GoSublime) (not working on [Ubuntu](https://github.com/DisposaBoy/GoSublime/issues/213))
