@@ -45,6 +45,7 @@
 * [JsRun](https://github.com/sindresorhus/sublime-jsrun)
 * [Koan](https://github.com/phyllisstein/Koan) (Working on OS X Only)
 * [Laravel Blade](https://github.com/Medalink/laravel-blade)
+* [LaTeXing](http://www.latexing.com)
 * [LaTeXTools](https://github.com/phyllisstein/LaTeXTools/tree/st3)
 * [less2css](https://github.com/timdouglas/sublime-less2css)
 * [local-history](https://github.com/vishr/local-history)
