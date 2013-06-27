@@ -162,6 +162,7 @@
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * SFTP
+* [STEmacsModelines](https://github.com/kvs/STEmacsModelines)
 * [SublimeCTags](https://github.com/SublimeText/CTags)
 * [SublimeCTagsPHP](https://github.com/erichard/SublimeCTagsPHP)
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
