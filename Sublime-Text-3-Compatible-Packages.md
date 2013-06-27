@@ -2,7 +2,7 @@
 
 ## Working ##
 * [ADBView](https://github.com/quarnster/ADBView)
-* [AdvanceNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
+* [AdvancedNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
     * Plan to add some enhancements to the ST3 branch, though master is compatible with both ST2 and ST3.
 * [Andrew](https://github.com/Korcholis/Andrew)
 * [AngularJS](https://github.com/angular-ui/AngularJS-sublime-package)
@@ -38,6 +38,7 @@
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [HipsterIpsum](https://github.com/phyllisstein/HipsterIpsum)
 * [IMESupport](https://github.com/chikatoike/IMESupport)
+* [InactivePanes](https://github.com/SublimeText/InactivePanes)
 * [JavaPropertiesEditor](https://github.com/seanliang/JavaPropertiesEditor)
 * [JavaScript Refactor] (https://github.com/s-a/sublime-text-refactor)
 * [JsFormat](https://github.com/jdc0589/JsFormat)
@@ -160,6 +161,7 @@
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
 * [HtmlTidy](https://github.com/welovewordpress/SublimeHtmlTidy)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
+* [InsertDate](https://github.com/FichteFoll/sublimetext-insertdate)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * SFTP
 * [STEmacsModelines](https://github.com/kvs/STEmacsModelines)
