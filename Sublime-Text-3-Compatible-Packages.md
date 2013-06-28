@@ -146,6 +146,8 @@
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
     * Checkout ST3 branch
+* [sublimeXiki](https://github.com/lunixbochs/SublimeXiki)
+    * Checkout ST3 branch
 * [Tag](https://github.com/SublimeText/Tag)
     * Checkout ST3 branch
 
