@@ -140,6 +140,8 @@
     * Checkout 'st3' branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout `sublime-text-3` branch
+* [SublimeREPL](https://github.com/wuub/SublimeREPL)
+    * Checkout `master` branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
