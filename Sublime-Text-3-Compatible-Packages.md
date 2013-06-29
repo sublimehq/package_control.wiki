@@ -124,8 +124,7 @@
 * [LineEndings](https://github.com/SublimeText/LineEndings)
     * Checkout branch st3
 * [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
-    * Patch with [pull request #71](https://github.com/revolunet/sublimetext-markdown-preview/pull/71)
-    * this pull request not work on latest Markdown Preview 'master' branch, would like to recommend to use michfield's [fork](https://github.com/michfield/sublimetext-markdown-preview) instead.
+    * Checkout ST3 branch
 * [Nodejs](https://github.com/tanepiper/SublimeText-Nodejs)
     * Checkout sublime-text-3 branch
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
