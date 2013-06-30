@@ -77,6 +77,7 @@
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
+* [SublimeGit](https://sublimegit.net)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
 * [SubliMerge](https://github.com/borysf/Sublimerge)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
