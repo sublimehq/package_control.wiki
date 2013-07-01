@@ -29,6 +29,7 @@
 * [File History](https://github.com/FichteFoll/sublimetext-filehistory)
 * [Filter Lines](https://github.com/davidpeckham/FilterLines)
 * [FindKeyConflicts](https://github.com/skuroda/FindKeyConflicts)
+* [Flatland](https://github.com/thinkpixellab/flatland) (theme)
 * [Floobits](https://github.com/Floobits/floobits-sublime) (Doesn't work with Sublime Text 2 on Windows. Works with Sublime Text 3 on Windows, and 2/3 on Linux/OS X.)
 * [GenerateUUID](https://github.com/SublimeText/GenerateUUID)
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
