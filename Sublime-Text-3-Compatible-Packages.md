@@ -132,6 +132,8 @@
     * Checkout sublime-text-3 branch
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
     * Needs additional packages installed
+* [PHPIntel](https://github.com/jotson/SublimePHPIntel)
+    * Checkout st3 branch
 * [PlistJsonConverter](https://github.com/facelessuser/PlistJsonConverter)
     * Checkout ST3 branch
 * [RegReplace](https://github.com/facelessuser/RegReplace/)
