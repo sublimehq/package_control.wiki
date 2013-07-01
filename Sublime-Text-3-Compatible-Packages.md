@@ -73,6 +73,7 @@
 * [Random Text](https://github.com/dallbee/RandomText)
 * [Ruby Hash Converter](https://github.com/iltempo/sublime-text-2-hash-syntax) (former Ruby 1.9 Hash Converter)
 * [Schemr](https://github.com/skt84/Schemr)
+* [Smart Delete](https://github.com/mac2000/sublime-smart-delete)
 * [Strapdown Markdown Preview](https://github.com/michfield/sublime-strapdown-preview)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
