@@ -79,7 +79,6 @@
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeGit](https://sublimegit.net)
-* [SublimeHighlight](https://github.com/n1k0/SublimeHighlight/) *— use the `python3` branch* 
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
 * [SubliMerge](https://github.com/borysf/Sublimerge)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
@@ -142,6 +141,8 @@
     * Checkout 'st3' branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout `sublime-text-3` branch
+* [SublimeHighlight](https://github.com/n1k0/SublimeHighlight/) 
+    * Checkout `python3` branch
 * [SublimeREPL](https://github.com/wuub/SublimeREPL)
     * Checkout `master` branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
