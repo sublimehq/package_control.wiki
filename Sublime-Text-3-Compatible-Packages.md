@@ -146,6 +146,8 @@
     * Checkout `sublime-text-3` branch
 * [SublimeHighlight](https://github.com/n1k0/SublimeHighlight/) 
     * Checkout `python3` branch
+* [SublimePeek](https://github.com/jlegewie/SublimePeek)
+    * Checkout ST3 branch
 * [SublimeREPL](https://github.com/wuub/SublimeREPL)
     * Checkout `master` branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
@@ -175,6 +177,7 @@
 * [InsertDate](https://github.com/FichteFoll/sublimetext-insertdate)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * SFTP
+* [Shell Turtlestein](https://github.com/misfo/Shell-Turtlestein)
 * [STEmacsModelines](https://github.com/kvs/STEmacsModelines)
 * [SublimeCTags](https://github.com/SublimeText/CTags)
 * [SublimeCTagsPHP](https://github.com/erichard/SublimeCTagsPHP)
