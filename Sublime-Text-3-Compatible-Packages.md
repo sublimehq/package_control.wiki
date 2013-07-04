@@ -93,6 +93,7 @@
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
 * [Trailing Spaces](https://github.com/SublimeText/TrailingSpaces)
 * [URLEncode](https://github.com/mastahyeti/URLEncode)
+* [View In Browser](https://github.com/adampresley/sublime-view-in-browser)
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 * [Wind](https://github.com/phyllisstein/Wind)
 
@@ -167,7 +168,9 @@
 ## Not working ##
 * [Alignment](https://github.com/wbond/sublime_alignment)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
+* [Blogify](https://github.com/adampresley/sublime-blogify)
 * [Completion](https://github.com/quarnster/completion)
+* [Debug Killer](https://github.com/adampresley/sublime-debugkiller)
 * [EasyMotion](https://github.com/tednaleid/sublime-EasyMotion)
 * [Gist](https://github.com/condemil/Gist)
 * [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
@@ -175,6 +178,7 @@
 * [HtmlTidy](https://github.com/welovewordpress/SublimeHtmlTidy)
 * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value) (Pull request submitted)
 * [InsertDate](https://github.com/FichteFoll/sublimetext-insertdate)
+* [JS Minify](https://github.com/adampresley/sublime-js-minify)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * SFTP
 * [Shell Turtlestein](https://github.com/misfo/Shell-Turtlestein)
