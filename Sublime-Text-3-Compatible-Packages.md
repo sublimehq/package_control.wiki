@@ -101,6 +101,8 @@
 * [Worksheet](https://github.com/jcartledge/sublime-worksheet)
 
 ## Needs Extra Steps ##
+* [Alignment](https://github.com/wbond/sublime_alignment)
+    * Check out [ST3 Fork](https://github.com/kevinsperrine/sublime_alignment/tree/python3)
 * [ApplySyntax](https://github.com/facelessuser/ApplySyntax)
     * Checkout ST3 branch
     * Previously known as [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
@@ -169,7 +171,6 @@
 * [Theme: Nexus](https://github.com/EleazarCrusader/nexus-theme)
 
 ## Not working ##
-* [Alignment](https://github.com/wbond/sublime_alignment)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Blogify](https://github.com/adampresley/sublime-blogify)
 * [Completion](https://github.com/quarnster/completion)
