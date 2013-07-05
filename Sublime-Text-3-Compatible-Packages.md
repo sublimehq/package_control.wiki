@@ -88,6 +88,7 @@
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
 * [SublimeXDebug](https://github.com/klaascuvelier/SublimeXdebug)
 * [sublime-github](https://github.com/bgreenlee/sublime-github)
+* [Surround](https://github.com/jcartledge/sublime-surround)
 * [Table Editor](https://github.com/vkocubinsky/SublimeTableEditor)
 * [Themr](https://github.com/skt84/Themr)
 * [TOML](https://github.com/lmno/TOML)
@@ -97,6 +98,7 @@
 * [View In Browser](https://github.com/adampresley/sublime-view-in-browser)
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 * [Wind](https://github.com/phyllisstein/Wind)
+* [Worksheet](https://github.com/jcartledge/sublime-worksheet)
 
 ## Needs Extra Steps ##
 * [ApplySyntax](https://github.com/facelessuser/ApplySyntax)
