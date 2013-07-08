@@ -164,6 +164,8 @@
     * Checkout `python3` branch
 * [SublimePeek](https://github.com/jlegewie/SublimePeek)
     * Checkout ST3 branch
+* [SublimeTODO](https://github.com/robcowie/SublimeTODO)
+    * Check out [ST3 Fork](https://github.com/dnatag/SublimeTODO)
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
@@ -200,7 +202,6 @@
 * [SublimeFormatSQL](https://github.com/freewizard/SublimeFormatSQL)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
 * [SublimeQuickFileCreator](https://github.com/noklesta/SublimeQuickFileCreator)
-* [SublimeTODO](https://github.com/robcowie/SublimeTODO)
 * SVN
 * [Sublime-Minifier](https://github.com/bistory/Sublime-Minifier)
 * [Terminal](https://github.com/wbond/sublime_terminal)
