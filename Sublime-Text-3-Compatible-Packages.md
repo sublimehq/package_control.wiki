@@ -155,6 +155,8 @@
     * Checkout ST3 branch
 * [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
     * Checkout 'st3' branch
+* [SublimeClipboardManager](https://github.com/colinta/SublimeClipboardManager)
+    * Checkout 'st3' branch
 * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
     * Checkout `sublime-text-3` branch
 * [SublimeHighlight](https://github.com/n1k0/SublimeHighlight/) 
