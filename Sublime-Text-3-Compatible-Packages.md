@@ -88,6 +88,7 @@
 * [SublimeGit](https://sublimegit.net)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
 * [SubliMerge](https://github.com/borysf/Sublimerge)
+* [SublimeREPL](https://github.com/wuub/SublimeREPL)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
 * [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
 * [SublimeTmpl](https://github.com/kairyou/SublimeTmpl)
@@ -163,8 +164,6 @@
     * Checkout `python3` branch
 * [SublimePeek](https://github.com/jlegewie/SublimePeek)
     * Checkout ST3 branch
-* [SublimeREPL](https://github.com/wuub/SublimeREPL)
-    * Checkout `master` branch
 * [StringUtilities](https://github.com/akalongman/sublimetext-stringutilities)
     * Checkout ST3 branch
 * [sublimelint](https://github.com/lunixbochs/sublimelint)
