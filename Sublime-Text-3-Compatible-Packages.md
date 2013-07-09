@@ -179,7 +179,8 @@
     * Checkout ST3 branch
 * [Tag](https://github.com/SublimeText/Tag)
     * Checkout ST3 branch
-
+* [WordCount](https://github.com/SublimeText/WordCount)
+    * Checkout st3 branch
 
 
 ## Works With Errors ##
