@@ -115,7 +115,7 @@
     * Previously known as [DetectSyntax](https://github.com/phillipkoebbe/DetectSyntax)
 * [BracketHighlighter2](https://github.com/facelessuser/BracketHighlighter)
     * Checkout BH2ST3 branch
-* [BufferScroll](https://github.com/adampresley/sublime-blogify)
+* [BufferScroll](https://github.com/titoBouzout/BufferScroll)
     * Checkout ST3 branch
 * [Change Quotes](https://github.com/colinta/SublimeChangeQuotes)
     * Checkout [st3 branch](https://github.com/colinta/SublimeChangeQuotes/tree/st3)
