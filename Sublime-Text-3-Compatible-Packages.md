@@ -107,6 +107,7 @@
 * [Vintageous](https://github.com/guillermooo/Vintageous)
 * [Wind](https://github.com/phyllisstein/Wind)
 * [Worksheet](https://github.com/jcartledge/sublime-worksheet)
+* [Xdebug Client](https://github.com/martomo/SublimeTextXdebug)
 
 ## Needs Extra Steps ##
 * [Alignment](https://github.com/wbond/sublime_alignment)
