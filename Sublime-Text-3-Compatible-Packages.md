@@ -97,6 +97,7 @@
 * [SublimeXDebug](https://github.com/klaascuvelier/SublimeXdebug)
 * [sublime-github](https://github.com/bgreenlee/sublime-github)
 * [Surround](https://github.com/jcartledge/sublime-surround)
+* [SyncedSideBar](https://github.com/sobstel/SyncedSideBar)
 * [Table Editor](https://github.com/vkocubinsky/SublimeTableEditor)
 * [Themr](https://github.com/skt84/Themr)
 * [TOML](https://github.com/lmno/TOML)
