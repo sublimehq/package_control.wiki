@@ -60,6 +60,7 @@
 * [Modific](https://github.com/gornostal/Modific)
 * [NaturalSelection](https://github.com/sublimator/NaturalSelection)
 * [Nettuts-Fetch](https://github.com/weslly/Nettuts-Fetch)
+* [Nil Theme](https://github.com/nilium/st2-nil-theme)
 * [ObjcToRubyMotion](https://github.com/thinkclay/Sublime-ObjcToRubyMotion)
 * [OmniMarkupPreviewer](https://github.com/timonwong/OmniMarkupPreviewer)
 * [Open-Include](https://github.com/SublimeText/Open-Include)
