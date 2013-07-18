@@ -127,6 +127,8 @@
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
 * [Codeivate](http://www.codeivate.com)
     * Checkout [sublime3 branch](https://github.com/codeivate/codeivate-st/tree/sublime3)
+* [CscopeSublime](https://github.com/ameyp/CscopeSublime)
+    * Checkout [ST3 branch](https://github.com/ameyp/CscopeSublime/tree/ST3)
 * [Ensime](https://github.com/sublimescala/sublime-ensime)
     * Checkout ST3 branch
 * [ExportHtml](https://github.com/facelessuser/ExportHtml)
