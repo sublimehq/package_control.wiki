@@ -84,6 +84,7 @@
 * [SelectUntil](https://github.com/xavi-/sublime-selectuntil)
 * [Smart Delete](https://github.com/mac2000/sublime-smart-delete)
 * [Soda Theme](https://github.com/buymeasoda/soda-theme/)
+* [Solarized Toggle](https://github.com/damccull/sublimetext-SolarizedToggle)
 * [Strapdown Markdown Preview](https://github.com/michfield/sublime-strapdown-preview)
 * [SublimeAStyleFormatter](https://github.com/timonwong/SublimeAStyleFormatter)
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
