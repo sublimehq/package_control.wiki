@@ -205,6 +205,7 @@
 * [InsertDate](https://github.com/FichteFoll/sublimetext-insertdate)
 * [JS Minify](https://github.com/adampresley/sublime-js-minify)
 * [KeymapManager](https://github.com/welefen/KeymapManager)
+* [Prefixr](https://github.com/wbond/sublime_prefixr.git) (use schmod's [fork](https://github.com/schmod/sublime_prefixr.git) for now)
 * SFTP
 * [Shell Turtlestein](https://github.com/misfo/Shell-Turtlestein)
 * [STEmacsModelines](https://github.com/kvs/STEmacsModelines)
