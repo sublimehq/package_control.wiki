@@ -173,6 +173,8 @@
     * Checkout `sublime-text-3` branch
 * [SublimeHighlight](https://github.com/n1k0/SublimeHighlight/) 
     * Checkout `python3` branch
+* [SublimeHttpRequester](https://github.com/braindamageinc/SublimeHttpRequester.git)
+    * Checkout ST3 branch
 * [SublimePeek](https://github.com/jlegewie/SublimePeek)
     * Checkout ST3 branch
 * [SublimeTODO](https://github.com/robcowie/SublimeTODO)
@@ -213,7 +215,6 @@
 * [SublimeCTagsPHP](https://github.com/erichard/SublimeCTagsPHP)
 * [SublimeCodeIntel](https://github.com/Kronuz/SublimeCodeIntel)
 * [SublimeFormatSQL](https://github.com/freewizard/SublimeFormatSQL)
-* [SublimeHttpRequester](https://github.com/braindamageinc/SublimeHttpRequester.git)
 * [SublimeJava](https://github.com/quarnster/SublimeJava) - NotADirectoryError when trying to run from `.sublime-package` file
 * [SublimeQuickFileCreator](https://github.com/noklesta/SublimeQuickFileCreator)
 * SVN
