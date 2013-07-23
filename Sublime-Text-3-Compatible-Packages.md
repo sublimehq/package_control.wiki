@@ -163,6 +163,8 @@
     * Checkout ST3 branch
 * [ScopeHunter](https://github.com/facelessuser/ScopeHunter)
     * Checkout ST3 branch
+* [Scriptogram](https://github.com/diije/Scriptogram)
+    * Install via git
 * [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
     * Checkout 'st3' branch
 * [SideBarGit](https://github.com/SublimeText/SideBarGit)
