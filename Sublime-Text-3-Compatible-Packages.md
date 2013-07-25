@@ -108,6 +108,7 @@
 * [TOML](https://github.com/lmno/TOML)
 * [Tradsim](https://github.com/erinata/SublimeTradsim)
 * [Trailing Spaces](https://github.com/SublimeText/TrailingSpaces)
+* [TWiki](https://github.com/darryllawson/SublimeTWiki)
 * [URLEncode](https://github.com/mastahyeti/URLEncode)
 * [View In Browser](https://github.com/adampresley/sublime-view-in-browser)
 * [Vintageous](https://github.com/guillermooo/Vintageous)
