@@ -19,6 +19,7 @@
 * [CriticMarkup](https://github.com/CriticMarkup/CriticMarkup-toolkit)
 * [CscopeSublime](https://github.com/ameyp/CscopeSublime)
 * [CSScomb](https://github.com/miripiruni/CSScomb-for-Sublime)
+* [CSSFontFamily](https://github.com/lcdsantos/CSSFontFamily)
 * [CursorRuler](https://github.com/icylace/CursorRuler)
 * [DeleteBlankLines](https://github.com/NicholasBuse/sublime_DeleteBlankLines)
 * [Djaneiro](https://github.com/squ1b3r/Djaneiro)
