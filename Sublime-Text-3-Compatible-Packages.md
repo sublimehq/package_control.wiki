@@ -214,6 +214,8 @@
 * [KeymapManager](https://github.com/welefen/KeymapManager)
 * [Prefixr](https://github.com/wbond/sublime_prefixr.git) (use schmod's [fork](https://github.com/schmod/sublime_prefixr.git) for now)
 * SFTP
+* [SnippetMaker](https://github.com/jugyo/SublimeSnippetMaker)
+    * [Issue filed](https://github.com/jugyo/SublimeSnippetMaker/issues/2)
 * [Shell Turtlestein](https://github.com/misfo/Shell-Turtlestein)
 * [STEmacsModelines](https://github.com/kvs/STEmacsModelines)
 * [SublimeCTags](https://github.com/SublimeText/CTags)
