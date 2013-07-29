@@ -70,6 +70,7 @@
 * [Origami](https://github.com/SublimeText/Origami)
 * [PackageResourceViewer] (https://github.com/skuroda/PackageResourceViewer) 
 * [Pandown](https://github.com/phyllisstein/Pandown)
+* [PgSQL](https://github.com/jobywalker/PgSQL-Sublime)
 * [Phoenix Theme](https://github.com/netatoo/phoenix-theme)
 * [Phpcs](https://github.com/benmatselby/sublime-phpcs)
 * [PHP Companion](https://github.com/erichard/SublimePHPCompanion)
