@@ -132,6 +132,8 @@
     * Modify file with directions [here](http://www.sublimetext.com/forum/viewtopic.php?f=5&t=3985#p43462)
 * [Codeivate](http://www.codeivate.com)
     * Checkout [sublime3 branch](https://github.com/codeivate/codeivate-st/tree/sublime3)
+* [EasyMotion](https://github.com/tednaleid/sublime-EasyMotion)
+    * Checkout [st3 branch](https://github.com/tednaleid/sublime-EasyMotion/tree/st3)
 * [Ensime](https://github.com/sublimescala/sublime-ensime)
     * Checkout ST3 branch
 * [ExportHtml](https://github.com/facelessuser/ExportHtml)
@@ -206,7 +208,6 @@
 * [Blogify](https://github.com/adampresley/sublime-blogify)
 * [Completion](https://github.com/quarnster/completion)
 * [Debug Killer](https://github.com/adampresley/sublime-debugkiller)
-* [EasyMotion](https://github.com/tednaleid/sublime-EasyMotion)
 * [Gist](https://github.com/condemil/Gist)
 * [Github Tools](https://github.com/temochka/sublime-text-2-github-tools)
 * [Highlight Duplicates](https://github.com/qur2/HighlightDuplicates)
