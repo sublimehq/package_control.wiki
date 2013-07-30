@@ -95,7 +95,6 @@
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeGit](https://sublimegit.net)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
-* [SubliMerge](https://github.com/borysf/Sublimerge)
 * [SublimeREPL](https://github.com/wuub/SublimeREPL)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
 * [SublimeSimpleSync](https://github.com/kairyou/SublimeSimpleSync)
@@ -181,6 +180,8 @@
     * Checkout `python3` branch
 * [SublimeHttpRequester](https://github.com/braindamageinc/SublimeHttpRequester.git)
     * Checkout ST3 branch
+* [SubliMerge](https://github.com/borysf/Sublimerge)
+    * Checkout `sublime-text-3` branch
 * [SublimePeek](https://github.com/jlegewie/SublimePeek)
     * Checkout ST3 branch
 * [SublimeTODO](https://github.com/robcowie/SublimeTODO)
