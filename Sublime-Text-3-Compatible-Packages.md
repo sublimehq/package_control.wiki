@@ -81,6 +81,7 @@
 * [Rails Latest Migration](https://github.com/alexpls/Rails-Latest-Migration)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
 * [Random Text](https://github.com/dallbee/RandomText)
+* [Rsub](https://github.com/henrikpersson/rsub) (Sublime Text support for TextMate's rmate)
 * [Ruby Hash Converter](https://github.com/iltempo/sublime-text-2-hash-syntax) (former Ruby 1.9 Hash Converter)
 * [RubyTest](https://github.com/maltize/sublime-text-2-ruby-tests)
 * [ScalaFormat](https://github.com/timonwong/ScalaFormat)
