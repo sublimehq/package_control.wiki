@@ -77,6 +77,7 @@
 * [PHP-Unit](https://github.com/klaascuvelier/sublime-phpunit)
 * [PersistentRegexHighlight] (https://github.com/skuroda/PersistentRegexHighlight)
 * [PlainTasks](https://github.com/aziz/PlainTasks)
+* [Pman](https://github.com/benmatselby/sublime-pman)
 * [Python PEP8 Autoformat](https://bitbucket.org/StephaneBunel/pythonpep8autoformat)
 * [Rails Latest Migration](https://github.com/alexpls/Rails-Latest-Migration)
 * [Rails Migration List](https://github.com/KELiON/RailsMigrationsList)
