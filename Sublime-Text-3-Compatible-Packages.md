@@ -39,6 +39,7 @@
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [GoSublime] (https://github.com/DisposaBoy/GoSublime) (not working on [Ubuntu](https://github.com/DisposaBoy/GoSublime/issues/213))
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
+* [Handlebars](https://github.com/daaain/Handlebars)
 * [Hex-to-HSL-Color](https://github.com/atadams/Hex-to-HSL-Color)
 * [HighlightWords](https://github.com/seanliang/HighlightWords)
 * [HipsterIpsum](https://github.com/phyllisstein/HipsterIpsum)
