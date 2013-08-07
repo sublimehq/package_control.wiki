@@ -35,7 +35,7 @@
 * [Flatland](https://github.com/thinkpixellab/flatland) (theme)
 * [Floobits](https://github.com/Floobits/floobits-sublime) (Doesn't work with Sublime Text 2 on Windows. Works with Sublime Text 3 on Windows, and 2/3 on Linux/OS X.)
 * [GenerateUUID](https://github.com/SublimeText/GenerateUUID)
-* [Gist](https://github.com/condemil/Gist) [8/4/13!](https://github.com/condemil/Gist/issues/78)
+* [Gist](https://github.com/condemil/Gist) (Updated: [8/4/13!](https://github.com/condemil/Gist/issues/78))
 * [GitGutter] (https://github.com/jisaacks/GitGutter)
 * [GoSublime] (https://github.com/DisposaBoy/GoSublime) (not working on [Ubuntu](https://github.com/DisposaBoy/GoSublime/issues/213))
 * [google-search](https://bitbucket.org/nwjlyons/google-search)
