@@ -97,6 +97,7 @@
 * [SublimeClang](https://github.com/quarnster/SublimeClang)
 * [SublimeGDB](https://github.com/quarnster/SublimeGDB)
 * [SublimeGit](https://sublimegit.net)
+* [Sublime-HTMLPrettify](https://github.com/victorporof/Sublime-HTMLPrettify)
 * [SublimeInsertDatetime](https://github.com/FichteFoll/sublimetext-insertdate)
 * [SublimeREPL](https://github.com/wuub/SublimeREPL)
 * [SublimeSBT](https://github.com/jarhart/SublimeSBT)
