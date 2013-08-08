@@ -56,6 +56,7 @@
 * [less2css](https://github.com/timdouglas/sublime-less2css)
 * [local-history](https://github.com/vishr/local-history)
 * [MarkAndMove](https://github.com/colinta/SublimeMarkAndMove)
+* [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
 * [Markboard3](https://github.com/phyllisstein/Markboard3) (Working on OS X Only)
 * [Marked.app Menu](https://github.com/jocelynmallon/sublime-text-2-marked)
 * [Mediawiker](https://github.com/tosher/Mediawiker)
@@ -158,8 +159,6 @@
     * Pull request submitted; check out the [ST3 Fork](https://github.com/adzenith/Sublime-Text-2-Inc-Dec-Value)
 * [LineEndings](https://github.com/SublimeText/LineEndings)
     * Checkout branch st3
-* [Markdown Preview](https://github.com/revolunet/sublimetext-markdown-preview)
-    * Checkout ST3 branch
 * [Nodejs](https://github.com/tanepiper/SublimeText-Nodejs)
     * Checkout sublime-text-3 branch
 * [NodeSelect](https://github.com/sublimator/NodeSelect)
