@@ -1,3 +1,3 @@
-Welcome to the sublime_package_control wiki!
+Welcome to the package_control wiki!
 
-[List of Sublime Text 3 Compatible Packages](https://github.com/wbond/sublime_package_control/wiki/Sublime-Text-3-Compatible-Packages)
+There is not much to find here, but maybe you want to check out https://packagecontrol.io or https://packagecontrol.io/docs?
